@@ -1,4 +1,3 @@
-# retrieval.py - Full Anthropic Contextual Retrieval RAG with BM25 + Reranking (COMPLETE FIX)
 import os
 import asyncio
 import numpy as np
